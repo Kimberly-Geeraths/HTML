@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV | Kimberly Geeraths</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100vh;
+        overflow: hidden;
+        font-family: "Open Sans", Arial, Helvetica, sans-serif;
+        background: #ead7b7;
+        color: #2c2c2c;
+        display: flex;
+        flex-direction: column;
+      }
+      header {
+        background: #dcc3a1;
+        color: black;
+        text-align: center;
+        padding: 2rem 1rem 0;
+        margin: 0;
+      }
+      nav {
+        background: #8a6642;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+      }
+      nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 1rem 0;
+        display: flex;
+        justify-content: center;
+        gap: 1.25rem;
+      }
+      nav a {
+        color: #fff;
+        text-decoration: none;
+        font-weight: 700;
+      }
+      nav a.active,
+      nav a:hover {
+        text-decoration: underline;
+      }
+      main {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: #f5f5dc;
+        margin: 1rem auto;
+        padding: 1.5rem;
+        border-radius: 12px;
+        max-width: 700px;
+        max-height: 70vh;
+        overflow: hidden;
+      }
+      .cv-button {
+        display: inline-block;
+        background: #e2725b;
+        color: #fff;
+        padding: 0.8rem 1.2rem;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 700;
+        margin-top: 1rem;
+      }
+      .cv-button:hover {
+        background: #8a6642;
+      }
+      footer {
+        background: #8a6642;
+        color: #fff;
+        text-align: center;
+        padding: 0.8rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Curriculum Vitae</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cv.html" class="active">CV</a></li>
+          <li><a href="ervaring.html">Ervaring</a></li>
+          <li><a href="hobbys.html">Hobby’s</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h2>Opleidingen</h2>
+      <ul>
+        <li>Programmeren – Thomas More Geel (2025 – heden)</li>
+        <li>Bartendercursus – Bartenderschool Barcelona (2017)</li>
+      </ul>
+
+      <h2>Vaardigheden</h2>
+      <ul>
+        <li>Stressbestendig</li>
+        <li>Goed samenwerken</li>
+        <li>Verantwoordelijk</li>
+        <li>Doorzettingsvermogen</li>
+        <li>Klantgericht</li>
+      </ul>
+
+      <a href="Kimberly_Geeraths_Cv_School.pdf" download class="cv-button"
+        >Download mijn CV</a
+      >
+    </main>
+
+    <footer><p>&copy; 2025 Kimberly Geeraths</p></footer>
+  </body>
+</html>

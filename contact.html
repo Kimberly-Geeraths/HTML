@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Kimberly Geeraths</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100vh;
+        overflow: hidden;
+        font-family: "Open Sans", Arial, Helvetica, sans-serif;
+        background: #ead7b7;
+        color: #2c2c2c;
+        display: flex;
+        flex-direction: column;
+      }
+      header {
+        background: #dcc3a1;
+        color: black;
+        text-align: center;
+        padding: 2rem 1rem 0;
+        margin: 0;
+      }
+      nav {
+        background: #8a6642;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+      }
+      nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 1rem 0;
+        display: flex;
+        justify-content: center;
+        gap: 1.25rem;
+      }
+      nav a {
+        color: #fff;
+        text-decoration: none;
+        font-weight: 700;
+      }
+      nav a.active,
+      nav a:hover {
+        text-decoration: underline;
+      }
+      main {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: #f5f5dc;
+        margin: 1rem auto;
+        padding: 2rem;
+        border-radius: 12px;
+        max-width: 700px;
+        max-height: 70vh;
+        overflow: hidden;
+      }
+      form {
+        display: grid;
+        gap: 0.6rem;
+        width: 100%;
+        max-width: 480px;
+      }
+      input,
+      textarea {
+        font: inherit;
+        padding: 0.6rem 0.8rem;
+        border-radius: 8px;
+        border: 1px solid #c8c0a7;
+        background: #fff;
+      }
+      button {
+        background: #e2725b;
+        color: #fff;
+        border: 0;
+        border-radius: 8px;
+        padding: 0.75rem 1rem;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #8a6642;
+      }
+      footer {
+        background: #8a6642;
+        color: #fff;
+        text-align: center;
+        padding: 0.8rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Contact</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cv.html">CV</a></li>
+          <li><a href="ervaring.html">Ervaring</a></li>
+          <li><a href="hobbys.html">Hobby’s</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h2>Stuur me een bericht</h2>
+      <form>
+        <input type="text" name="naam" placeholder="Naam" required />
+        <input type="email" name="email" placeholder="E-mailadres" required />
+        <textarea
+          name="bericht"
+          rows="3"
+          placeholder="Bericht"
+          required
+        ></textarea>
+        <button type="button">Verzenden</button>
+      </form>
+    </main>
+
+    <footer><p>&copy; 2025 Kimberly Geeraths</p></footer>
+  </body>
+</html>
